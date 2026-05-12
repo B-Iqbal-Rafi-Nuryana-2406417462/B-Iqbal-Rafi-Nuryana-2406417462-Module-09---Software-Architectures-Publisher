@@ -9,3 +9,5 @@ URL yang sama persis itu artinya program publisher dan subscriber sama-sama terh
 ![Running Rabbit](image.png)
 
 ![Sending and Processing event](image-1.png)
+
+![Monitoring chart based on publisher](image-2.png)
